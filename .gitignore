@@ -1,0 +1,21 @@
+# 비밀 — 절대 커밋 금지 (ElevenLabs API key)
+.env.local
+.env
+
+# 도구 상태 / 세션
+.bkit/
+.omc/
+.claude/
+
+# 원본 에셋 (231MB, 웹 배포엔 site/media/로 추출됨 — 로컬 보관)
+assets/
+
+# 임베드 단일파일 빌드 + 백업 + 로그 (카톡/메일 공유용, 로컬 보관)
+output/
+배포용/
+
+# 기타
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
